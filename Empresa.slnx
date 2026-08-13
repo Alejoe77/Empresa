@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Empresa.Entity/Empresa.Entity.csproj" />
+  <Project Path="Empresa.View/Empresa.View.csproj" />
+</Solution>
